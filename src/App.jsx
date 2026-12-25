@@ -1,3 +1,4 @@
+import Hero from './Components/Hero/Hero'
 import GlobalStyle from './GlobalStyles'
 import './App.css'
 
@@ -6,7 +7,7 @@ function App() {
   return (
     <>
     <GlobalStyle/>
-<h1>Weather Project</h1>
+<Hero/>
     </>
   )
 }
