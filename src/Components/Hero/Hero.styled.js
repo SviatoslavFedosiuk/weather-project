@@ -1,3 +1,4 @@
+
 import styled from "styled-components";
 import bg from "../../images/bcg.webp";
 
@@ -53,47 +54,68 @@ export const List = styled.ul`
   @media (min-width: 768px) {
     width: 100%;
     max-width: 900px;
-    padding-left: 0;
+    padding: 0;
     border: none;
 
     flex-direction: row;
     justify-content: center;
-    align-items: stretch;
+    align-items: flex-start;
     gap: 40px;
 
-    > li {
+    & li {
       flex: 1 1 0;
       min-width: 0;
       display: flex;
       flex-direction: column;
-      justify-content: center;
     }
 
-    > li:first-child {
+    & li:first-child {
+      align-items: flex-end;
       text-align: right;
       border-right: 2px solid #fff;
       padding-right: 40px;
     }
 
-    > li:last-child {
+    & li:last-child {
+      align-items: flex-start;
       text-align: left;
+    }
+
+    /* Друга p */
+    & li:last-child p {
+      width: 172px;
+      max-width: 172px;
+    }
+  }
+
+  @media (min-width: 1200px) {
+    & li:last-child p {
+      width: 345px;
+      max-width: 345px;
     }
   }
 `;
 
 export const Text = styled.p`
   margin: 0;
+  width: 100%;
+  max-width: 136px;
+  box-sizing: border-box;
+
   color: #fff;
   font-size: 10px;
   font-weight: 500;
   line-height: 1.5;
+  overflow-wrap: break-word;
 
   @media (min-width: 768px) {
     font-size: 14px;
+    max-width: 172px;
   }
 
   @media (min-width: 1200px) {
     font-size: 24px;
+    max-width: 345px;
   }
 `;
 
@@ -104,14 +126,15 @@ export const Form = styled.form`
   max-width: 174px;
   height: 15px;
   margin: 0 auto;
+
   @media (min-width: 768px) {
     max-width: 402px;
-  height: 27px;
+    height: 27px;
   }
 
   @media (min-width: 1200px) {
-   max-width: 625px;
-  height: 42px;
+    max-width: 625px;
+    height: 42px;
   }
 `;
 
@@ -121,9 +144,9 @@ export const Input = styled.input`
   height: 100%;
   box-sizing: border-box;
 
-  padding: 0 18px;
+  padding: 3px 18px;
   border: none;
-  border-radius: 10px 0 0 10px;
+  border-radius: 5px 0 0 5px;
 
   background-color: #d9d9d9;
   color: #222;
@@ -135,9 +158,8 @@ export const Input = styled.input`
 `;
 
 export const SearchButton = styled.button`
-  flex: 0 0 54px;
+  flex: 0 0 30px;
   height: 100%;
-  max-width: 30px;
   box-sizing: border-box;
 
   display: inline-flex;
@@ -147,7 +169,7 @@ export const SearchButton = styled.button`
   padding: 0;
   border: none;
   border-left: 2px solid #000;
-  border-radius: 0 10px 10px 0;
+  border-radius: 0 5px 5px 0;
 
   background-color: #ffb36c;
   color: #0b0b0b;

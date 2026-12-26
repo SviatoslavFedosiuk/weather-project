@@ -1,15 +1,15 @@
-import Hero from './Components/Hero/Hero'
-import GlobalStyle from './GlobalStyles'
-import './App.css'
+import Hero from "./Components/Hero/Hero";
+import GlobalStyle from "./GlobalStyles";
+import { WeatherProvider } from "./context/WeatherContext";
+import "./App.css";
 
 function App() {
-
   return (
-    <>
-    <GlobalStyle/>
-<Hero/>
-    </>
-  )
+    <WeatherProvider>
+      <GlobalStyle />
+      <Hero />
+    </WeatherProvider>
+  );
 }
 
-export default App
+export default App;
