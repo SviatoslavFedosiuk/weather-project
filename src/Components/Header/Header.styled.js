@@ -85,7 +85,6 @@ export const Button = styled.button`
 `;
 
 export const Photo = styled.img`
-    background-color: white;
     width: 35px;
     height: 35px;
     object-fit: contain;
