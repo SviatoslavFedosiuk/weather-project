@@ -1,5 +1,6 @@
 import { Navigation, List, Item, Link, Button, Photo} from "./Header.styled";
-import logo from "../../images/logo.svg"
+import logo from "../../images/svg/logo.svg"
+import user from "../../images/svg/user.svg"
 
 function Header() {
   return (
@@ -12,7 +13,7 @@ function Header() {
             <Link href="">Contacts</Link>
             <Link href="">Menu</Link>
             <Button type="button">Sign Up</Button>
-            <img src="" alt="User" />
+            <img src={user} alt="User" />
           </Item>
         </List>
       </Navigation>
