@@ -256,7 +256,6 @@ Error generating stack: `+e.message+`
         height: 40px;
     }
 `,yo=ha.img`
-    background-color: white;
     width: 35px;
     height: 35px;
     object-fit: contain;
@@ -265,7 +264,7 @@ Error generating stack: `+e.message+`
         width: 40px;
         height: 40px;
     }
-`,bo=`data:image/svg+xml,%3c!--%20Generated%20by%20IcoMoon.io%20--%3e%3csvg%20version='1.1'%20xmlns='http://www.w3.org/2000/svg'%20width='47'%20height='32'%20viewBox='0%200%2047%2032'%3e%3cpath%20d='M0%200h46.857v32h-46.857v-32z'%3e%3c/path%3e%3c/svg%3e`;function xo(){return S.jsx(S.Fragment,{children:S.jsx(mo,{children:S.jsx(ho,{children:S.jsxs(go,{children:[S.jsx(yo,{src:bo,alt:`Logo`}),S.jsx(_o,{href:``,children:`Who we are`}),S.jsx(_o,{href:``,children:`Contacts`}),S.jsx(_o,{href:``,children:`Menu`}),S.jsx(vo,{type:`button`,children:`Sign Up`}),S.jsx(`img`,{src:``,alt:`User`})]})})})})}var So=function(e,...t){let n=fa(e,...t),r=`sc-global-${er(JSON.stringify(n))}`,i=new _a(n,r),a=e=>{let t=ia(),n=v.useContext(aa),a;{let e=v.useRef(null);e.current!==null&&e.current.sheet===t.styleSheet||(e.current={instance:t.styleSheet.allocateGSInstance(r),sheet:t.styleSheet}),a=e.current.instance}return t.styleSheet.server&&o(a,e,t.styleSheet,n,t.stylis),v.useLayoutEffect(()=>{t.styleSheet.server||o(a,e,t.styleSheet,n,t.stylis)},i.isStatic?[a,t.styleSheet,i]:[a,e,t.styleSheet,n,t.stylis,i]),v.useLayoutEffect(()=>()=>{t.styleSheet.server||i.removeStyles(a,t.styleSheet)},[a,t.styleSheet,i]),null};function o(e,t,n,r,o){if(i.isStatic)i.renderStyles(e,cn,n,o);else{let s=Object.assign(Object.assign({},t),{theme:_n(t,r,a.defaultProps)});i.renderStyles(e,s,n,o)}}return v.memo(a)}`
+`,bo=`/weather-project/assets/logo-hgaSGXSZ.svg`,xo=`/weather-project/assets/user-B2psB655.svg`;function So(){return S.jsx(S.Fragment,{children:S.jsx(mo,{children:S.jsx(ho,{children:S.jsxs(go,{children:[S.jsx(yo,{src:bo,alt:`Logo`}),S.jsx(_o,{href:``,children:`Who we are`}),S.jsx(_o,{href:``,children:`Contacts`}),S.jsx(_o,{href:``,children:`Menu`}),S.jsx(vo,{type:`button`,children:`Sign Up`}),S.jsx(`img`,{src:xo,alt:`User`})]})})})})}var Co=function(e,...t){let n=fa(e,...t),r=`sc-global-${er(JSON.stringify(n))}`,i=new _a(n,r),a=e=>{let t=ia(),n=v.useContext(aa),a;{let e=v.useRef(null);e.current!==null&&e.current.sheet===t.styleSheet||(e.current={instance:t.styleSheet.allocateGSInstance(r),sheet:t.styleSheet}),a=e.current.instance}return t.styleSheet.server&&o(a,e,t.styleSheet,n,t.stylis),v.useLayoutEffect(()=>{t.styleSheet.server||o(a,e,t.styleSheet,n,t.stylis)},i.isStatic?[a,t.styleSheet,i]:[a,e,t.styleSheet,n,t.stylis,i]),v.useLayoutEffect(()=>()=>{t.styleSheet.server||i.removeStyles(a,t.styleSheet)},[a,t.styleSheet,i]),null};function o(e,t,n,r,o){if(i.isStatic)i.renderStyles(e,cn,n,o);else{let s=Object.assign(Object.assign({},t),{theme:_n(t,r,a.defaultProps)});i.renderStyles(e,s,n,o)}}return v.memo(a)}`
   *,
   *::before,
   *::after {
@@ -357,4 +356,4 @@ Error generating stack: `+e.message+`
     background-color: transparent;
   }
 
-`;y.createRoot(document.getElementById(`root`)).render(S.jsx(_.StrictMode,{children:S.jsx(C,{children:S.jsx(function({children:e}){let[t,n]=_.useState(``),r={searchQuery:t,setSearchQuery:n};return S.jsx(re.Provider,{value:r,children:e})},{children:S.jsx(function(){return S.jsxs(C,{children:[S.jsx(So,{}),S.jsx(xo,{}),S.jsx(po,{})]})},{})})})}));
+`;y.createRoot(document.getElementById(`root`)).render(S.jsx(_.StrictMode,{children:S.jsx(C,{children:S.jsx(function({children:e}){let[t,n]=_.useState(``),r={searchQuery:t,setSearchQuery:n};return S.jsx(re.Provider,{value:r,children:e})},{children:S.jsx(function(){return S.jsxs(C,{children:[S.jsx(Co,{}),S.jsx(So,{}),S.jsx(po,{})]})},{})})})}));
