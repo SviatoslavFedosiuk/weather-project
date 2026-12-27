@@ -151,7 +151,8 @@ export const Photo = styled.img`
 `;
 
 export const Burger = styled.button`
-    display: none;
+    display: flex;
+    align-items: center;
     background: none;
     border: none;
     font-size: 10px;
@@ -159,8 +160,8 @@ export const Burger = styled.button`
     color: black;
     font-family: "Montserrat Alternates", sans-serif;
 
-    @media (max-width: 430px) {
-     display: block;
+    @media (min-width: 430px) {
+     display: none;
     }
 `;
 

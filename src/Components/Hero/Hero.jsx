@@ -15,7 +15,7 @@ import { weatherDate } from "../../../api/weather";
 
 function Hero() {
   const { weather, loading, error, fetchWeather } = useWeather();
-  const [city, setCity] = useState("");
+  const [inputValue, setInputValue] = useState("");
 
   const dateInfo = weather?.current
     ? weatherDate(weather.current.dt, weather.current.timezone)
@@ -23,7 +23,12 @@ function Hero() {
 
   const handleSubmit = (e) => {
     e.preventDefault();
-    fetchWeather(city);
+
+     if (inputValue === "") {
+      return
+    }
+
+    fetchWeather(inputValue);
   };
 
   return (
@@ -57,8 +62,8 @@ function Hero() {
             type="text"
             placeholder="Search location..."
             aria-label="Search location"
-            value={city}
-            onChange={(e) => setCity(e.target.value)}
+            value={inputValue}
+            onChange={(e) => setInputValue(e.target.value)}
           />
           <SearchButton type="submit" aria-label="Search">
             <HiMagnifyingGlass />

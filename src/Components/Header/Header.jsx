@@ -1,19 +1,31 @@
-import { Navigation, List, Item, Link, Button, Logo, Photo, Burger, Arrow} from "./Header.styled";
+import {
+  Navigation,
+  List,
+  Item,
+  Link,
+  Button,
+  Logo,
+  Photo,
+  Burger,
+  Arrow,
+} from "./Header.styled";
 import { useState } from "react";
-import logo from "../../images/svg/logo.svg"
-import user from "../../images/svg/user.svg"
+import logo from "../../images/svg/logo.svg";
+import user from "../../images/svg/user.svg";
+import { IoIosArrowDown } from "react-icons/io";
 
 function Header() {
-
-  const [isOpen, setIsOpen] = useState(false)
+  const [isOpen, setIsOpen] = useState(false);
   return (
     <>
       <Navigation>
-
         <Logo src={logo} alt="Logo" />
 
         <Burger onClick={() => setIsOpen(!isOpen)}>
-          Menu <Arrow $isOpen={isOpen}>⌄</Arrow>
+          <span>Menu</span>
+          <Arrow $isOpen={isOpen}>
+            <IoIosArrowDown />
+          </Arrow>
         </Burger>
 
         <List $isOpen={isOpen}>
@@ -26,7 +38,6 @@ function Header() {
           </Item>
         </List>
       </Navigation>
-
     </>
   );
 }

@@ -7,10 +7,14 @@ export function WeatherProvider({ children }) {
   const [weather, setWeather] = useState(null);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState(null);
+  const [query, setQuery] = useState("");
 
-  const fetchWeather = async (city = "Lviv") => {
+  const fetchWeather = async (city) => {
     const cleanCity = city.toLowerCase().trim();
-    if (!cleanCity) return;
+    setLoading(true);
+    setError(null);
+    setQuery(cleanCity)
+
 
     setLoading(true);
     setError(null);
@@ -26,7 +30,7 @@ export function WeatherProvider({ children }) {
   };
 
   useEffect(() => {
-    fetchWeather("Lviv");
+    fetchWeather("Kyiv");
   }, []);
 
   return (
