@@ -14,7 +14,7 @@ import logo from "../../images/svg/logo.svg";
 import user from "../../images/svg/user.svg";
 import { IoIosArrowDown } from "react-icons/io";
 
-function Header() {
+function Header({onOpen}) {
   const [isOpen, setIsOpen] = useState(false);
   return (
     <>
@@ -33,7 +33,7 @@ function Header() {
             <Link href="">Who we are</Link>
             <Link href="">Contacts</Link>
             <Link href="">Menu</Link>
-            <Button type="button">Sign Up</Button>
+            <Button onClick={() => onOpen(true)} type="button">Sign Up</Button>
             <Photo src={user} alt="User" />
           </Item>
         </List>
