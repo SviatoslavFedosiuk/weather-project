@@ -270,6 +270,7 @@ Error generating stack: `+e.message+`
     box-sizing: border-box;
     font-weight: 500;
     border: none;
+    color: black;
     font-size: 14px;
     border-radius: 10px;
     background-color: #E4E4E4;
@@ -330,7 +331,7 @@ Error generating stack: `+e.message+`
     @media (min-width: 1200px) {
         font-size: 10px;
     }
-`;function To({onClose:e}){return S.jsx(S.Fragment,{children:S.jsx(vo,{onClick:t=>{t.target===t.currentTarget&&e(!1)},className:`overlay`,children:S.jsxs(yo,{className:`modal`,children:[S.jsx(bo,{children:`Sign up`}),S.jsx(xo,{children:`Username`}),S.jsx(So,{type:`text`,placeholder:`Username`}),S.jsx(xo,{children:`E-Mail`}),S.jsx(So,{type:`text`,placeholder:`E-Mail`}),S.jsx(xo,{children:`Password`}),S.jsx(So,{type:`text`,placeholder:`Password`}),S.jsx(Co,{type:`button`,children:`Sign up`}),S.jsx(wo,{children:`Already have an account? Log In`})]})})})}var Eo=M.nav`
+`;function To({onClose:e,setUserName:t}){let[n,r]=_.useState(``),[i,a]=_.useState(``),[o,s]=_.useState(``);return S.jsx(S.Fragment,{children:S.jsx(vo,{onClick:t=>{t.target===t.currentTarget&&e(!1)},className:`overlay`,children:S.jsxs(yo,{className:`modal`,children:[S.jsx(bo,{children:`Sign up`}),S.jsx(xo,{children:`Username`}),S.jsx(So,{type:`text`,placeholder:`Username`,value:n,onChange:e=>r(e.target.value)}),S.jsx(xo,{children:`E-Mail`}),S.jsx(So,{type:`email`,placeholder:`E-Mail`,value:i,onChange:e=>a(e.target.value)}),S.jsx(xo,{children:`Password`}),S.jsx(So,{type:`password`,placeholder:`Password`,value:o,onChange:e=>s(e.target.value)}),S.jsx(Co,{onClick:()=>{!n.trim()||!i.trim()||!o.trim()?alert(`Please fill in all fields!`):(t(n),e())},type:`button`,children:`Sign up`}),S.jsx(wo,{children:`Already have an account? Log In`})]})})})}var Eo=M.nav`
     width: 100%;
     height: 80px;
     position: relative;
@@ -485,7 +486,7 @@ Error generating stack: `+e.message+`
     line-height: 1;
     transform: ${({$isOpen:e})=>e?`rotate(-90deg)`:`rotate(0deg)`};
     transition: transform 0.3s ease;
-`,cs=`/weather-project/assets/logo-gPRod2xH.svg`,ls=`/weather-project/assets/user-cX3MBtbR.svg`;function us(e){return mo({tag:`svg`,attr:{viewBox:`0 0 512 512`},child:[{tag:`path`,attr:{d:`M433 288.8c-7.7 0-14.3 5.9-14.9 13.6-6.9 83.1-76.8 147.9-161.8 147.9-89.5 0-162.4-72.4-162.4-161.4 0-87.6 70.6-159.2 158.2-161.4 2.3-.1 4.1 1.7 4.1 4v50.3c0 12.6 13.9 20.2 24.6 13.5L377 128c10-6.3 10-20.8 0-27.1l-96.1-66.4c-10.7-6.7-24.6.9-24.6 13.5v45.7c0 2.2-1.7 4-3.9 4C148 99.8 64 184.6 64 288.9 64 394.5 150.1 480 256.3 480c100.8 0 183.4-76.7 191.6-175.1.8-8.7-6.2-16.1-14.9-16.1z`},child:[]}]})(e)}function ds(e){return mo({tag:`svg`,attr:{viewBox:`0 0 512 512`},child:[{tag:`path`,attr:{d:`M256 294.1L383 167c9.4-9.4 24.6-9.4 33.9 0s9.3 24.6 0 34L273 345c-9.1 9.1-23.7 9.3-33.1.7L95 201.1c-4.7-4.7-7-10.9-7-17s2.3-12.3 7-17c9.4-9.4 24.6-9.4 33.9 0l127.1 127z`},child:[]}]})(e)}function fs({onOpen:e}){let[t,n]=_.useState(!1);return S.jsx(S.Fragment,{children:S.jsxs(Eo,{children:[S.jsx(is,{src:cs,alt:`Logo`}),S.jsxs(os,{onClick:()=>n(!t),children:[S.jsx(`span`,{children:`Menu`}),S.jsx(ss,{$isOpen:t,children:S.jsx(ds,{})})]}),S.jsx(es,{$isOpen:t,children:S.jsxs(ts,{children:[S.jsx(ns,{href:``,children:`Who we are`}),S.jsx(ns,{href:``,children:`Contacts`}),S.jsx(ns,{href:``,children:`Menu`}),S.jsx(rs,{onClick:()=>e(!0),type:`button`,children:`Sign Up`}),S.jsx(as,{src:ls,alt:`User`})]})})]})})}var ps=M.div`
+`,cs=`/weather-project/assets/logo-gPRod2xH.svg`,ls=`/weather-project/assets/user-cX3MBtbR.svg`;function us(e){return mo({tag:`svg`,attr:{viewBox:`0 0 512 512`},child:[{tag:`path`,attr:{d:`M433 288.8c-7.7 0-14.3 5.9-14.9 13.6-6.9 83.1-76.8 147.9-161.8 147.9-89.5 0-162.4-72.4-162.4-161.4 0-87.6 70.6-159.2 158.2-161.4 2.3-.1 4.1 1.7 4.1 4v50.3c0 12.6 13.9 20.2 24.6 13.5L377 128c10-6.3 10-20.8 0-27.1l-96.1-66.4c-10.7-6.7-24.6.9-24.6 13.5v45.7c0 2.2-1.7 4-3.9 4C148 99.8 64 184.6 64 288.9 64 394.5 150.1 480 256.3 480c100.8 0 183.4-76.7 191.6-175.1.8-8.7-6.2-16.1-14.9-16.1z`},child:[]}]})(e)}function ds(e){return mo({tag:`svg`,attr:{viewBox:`0 0 512 512`},child:[{tag:`path`,attr:{d:`M256 294.1L383 167c9.4-9.4 24.6-9.4 33.9 0s9.3 24.6 0 34L273 345c-9.1 9.1-23.7 9.3-33.1.7L95 201.1c-4.7-4.7-7-10.9-7-17s2.3-12.3 7-17c9.4-9.4 24.6-9.4 33.9 0l127.1 127z`},child:[]}]})(e)}function fs({onOpen:e,userName:t={userName:t}}){let[n,r]=_.useState(!1);return S.jsx(S.Fragment,{children:S.jsxs(Eo,{children:[S.jsx(is,{src:cs,alt:`Logo`}),S.jsxs(os,{onClick:()=>r(!n),children:[S.jsx(`span`,{children:`Menu`}),S.jsx(ss,{$isOpen:n,children:S.jsx(ds,{})})]}),S.jsx(es,{$isOpen:n,children:S.jsxs(ts,{children:[S.jsx(ns,{href:``,children:`Who we are`}),S.jsx(ns,{href:``,children:`Contacts`}),S.jsx(ns,{href:``,children:`Menu`}),S.jsx(rs,{onClick:()=>e(!0),type:`button`,children:t||`Sign Up`}),S.jsx(as,{src:ls,alt:`User`})]})})]})})}var ps=M.div`
   width: 40px;
   height: 40px;
   border: 4px solid #ffb36c;
@@ -728,4 +729,4 @@ Error generating stack: `+e.message+`
     background-color: transparent;
   }
 
-`;y.createRoot(document.getElementById(`root`)).render(S.jsx(_.StrictMode,{children:S.jsx(C,{children:S.jsx(function({children:e}){let[t,n]=_.useState(``),r={searchQuery:t,setSearchQuery:n};return S.jsx(ie.Provider,{value:r,children:e})},{children:S.jsx(function(){let[e,t]=_.useState(!1);return S.jsxs(C,{children:[S.jsx(ac,{}),S.jsx(fs,{onOpen:t}),e===!0&&S.jsx(To,{onClose:t}),S.jsx(_o,{}),S.jsx(ic,{})]})},{})})})}));
+`;y.createRoot(document.getElementById(`root`)).render(S.jsx(_.StrictMode,{children:S.jsx(C,{children:S.jsx(function({children:e}){let[t,n]=_.useState(``),r={searchQuery:t,setSearchQuery:n};return S.jsx(ie.Provider,{value:r,children:e})},{children:S.jsx(function(){let[e,t]=_.useState(!1),[n,r]=_.useState(``);return S.jsxs(C,{children:[S.jsx(ac,{}),S.jsx(fs,{onOpen:t,userName:n}),e===!0&&S.jsx(To,{onClose:t,setUserName:r}),S.jsx(_o,{}),S.jsx(ic,{})]})},{})})})}));
