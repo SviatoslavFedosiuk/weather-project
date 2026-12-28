@@ -1,4 +1,3 @@
-
 import styled from "styled-components";
 
 export const Overlay = styled.div`
@@ -98,6 +97,7 @@ export const Input = styled.input`
     box-sizing: border-box;
     font-weight: 500;
     border: none;
+    color: black;
     font-size: 14px;
     border-radius: 10px;
     background-color: #E4E4E4;
