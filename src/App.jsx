@@ -9,13 +9,14 @@ import "./App.css";
 
 function App() {
 
-  const [isModalOpen, setIsModalOpen] = useState(false)
+  const [isModalOpen, setIsModalOpen] = useState(false);
+  const [userName, setUserName] = useState("");
 
   return (
     <WeatherProvider>
       <GlobalStyle />
-      <Header onOpen={setIsModalOpen}/>
-      {isModalOpen === true && <Modal onClose={setIsModalOpen}/>}
+      <Header onOpen={setIsModalOpen}  userName={userName}/>
+      {isModalOpen === true && <Modal onClose={setIsModalOpen} setUserName={setUserName}/>}
       <Hero />
       <WeatherCards/>
     </WeatherProvider>
