@@ -3,7 +3,6 @@ import { Container } from "../../Container.styled";
 import WeatherItem from "./WeatherItem/WeatherItem";
 import Loader from "./Loader/Loader";
 import { CardsList } from "./WeatherCards.styled";
-
 function WeatherCards() {
   const { weather, loading, error } = useWeather();
 
@@ -20,7 +19,8 @@ function WeatherCards() {
           <CardsList>
             {weather.map((weath) => (
   <WeatherItem
-    key={weath.id}
+  key={weath.id}
+    id={weath.id}
     weather={weath}
   />
 ))}

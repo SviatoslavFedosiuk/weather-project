@@ -10,34 +10,50 @@ export function WeatherProvider({ children }) {
   const [searchValue, setSearchValue] = useState("");
 
   const fetchWeather = async (city) => {
-    const cleanCity = city.toLowerCase().trim();
-    setLoading(true);
-    setError(null);
-    setSearchValue(cleanCity)
+  const cleanCity = city.toLowerCase().trim();
 
+  setLoading(true);
+  setError(null);
+  setSearchValue(cleanCity);
 
-    try {
-      const data = await getWeather(cleanCity);
-      setWeather((prevWeather) => [
+  try {
+    const data = await getWeather(cleanCity);
+
+    setWeather((prevWeather) => {
+      const existingCity = prevWeather.find(
+        (item) =>
+          item.current.name.toLowerCase() === cleanCity
+      );
+
+      if (existingCity) {
+        return prevWeather.map((item) =>
+          item.id === existingCity.id
+            ? { ...item, ...data }
+            : item
+        );
+      }
+
+      return [
         ...prevWeather,
         {
           id: Date.now(),
-          ...data
-        }
-      ]);
-    } catch (err) {
-      setError(err);
-    } finally {
-      setLoading(false);
-    }
-  };
+          ...data,
+        },
+      ];
+    });
+  } catch (err) {
+    setError(err);
+  } finally {
+    setLoading(false);
+  }
+};
 
   useEffect(() => {
     fetchWeather("Kyiv");
   }, []);
 
   return (
-    <WeatherContext.Provider value={{ weather, loading, error, fetchWeather }}>
+    <WeatherContext.Provider value={{ weather, setWeather, loading, error, fetchWeather }}>
       {children}
     </WeatherContext.Provider>
   );
