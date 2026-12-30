@@ -16,6 +16,7 @@ function Modal({onClose, setUserName}) {
       setEmail(user.email || "")
       setPassword(user.password || "")
     }
+
   }, [])
 
   const handleBacdropClick = (evt) => {
@@ -31,6 +32,7 @@ function Modal({onClose, setUserName}) {
     }
 
     if (!email.endsWith("@gmail.com")) {
+
       alert("Email must end with @gmail.com!")
       return
     }
@@ -42,6 +44,8 @@ function Modal({onClose, setUserName}) {
     }
 
     localStorage.setItem("user", JSON.stringify(userData))
+=======
+
 
     setUserName(name)
     onClose()

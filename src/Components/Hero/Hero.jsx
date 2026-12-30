@@ -17,8 +17,8 @@ function Hero() {
   const { weather, loading, error, fetchWeather } = useWeather();
   const [inputValue, setInputValue] = useState("");
 
-  const dateInfo = weather?.current
-    ? weatherDate(weather.current.dt, weather.current.timezone)
+  const dateInfo = weather[0]?.current
+    ? weatherDate(weather[0].current.dt, weather[0].current.timezone)
     : null;
 
   const handleSubmit = (e) => {
@@ -29,6 +29,7 @@ function Hero() {
     }
 
     fetchWeather(inputValue);
+    setInputValue("")
   };
 
   return (
@@ -61,7 +62,6 @@ function Hero() {
           <Input
             type="text"
             placeholder="Search location..."
-            aria-label="Search location"
             value={inputValue}
             onChange={(e) => setInputValue(e.target.value)}
           />
