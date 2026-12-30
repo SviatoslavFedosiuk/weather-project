@@ -30,10 +30,11 @@ function Modal({onClose, setUserName}) {
       return
     }
 
-     if (!email.endsWith("@gmail.com")) {
+    if (!email.endsWith("@gmail.com")) {
     alert("Email must end with @gmail.com!")
     return
   }
+
 
   const userData = {
     name: name,
