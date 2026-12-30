@@ -1,10 +1,22 @@
 import {Overlay, ModalWindow, Title, Text, Input, Button, Link} from "./Modal.styled"
-import { useState } from "react"
+import { useState, useEffect } from "react"
 
 function Modal({onClose, setUserName}) {
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
+
+  useEffect(() => {
+    const savedUser = localStorage.getItem("user")
+    const user = JSON.parse(savedUser)
+
+    if (savedUser) {
+      setName(user.name)
+      setEmail(user.email)
+      setPassword(user.password)
+    }
+
+  }, [])
 
   const handleBacdropClick = (evt) => {
     if (evt.target === evt.currentTarget) {
@@ -17,6 +29,19 @@ function Modal({onClose, setUserName}) {
       alert("Please fill in all fields!")
       return
     }
+
+     if (!email.endsWith("@gmail.com")) {
+    alert("Email must end with @gmail.com!")
+    return
+  }
+
+  const userData = {
+    name: name,
+    email: email,
+    password: password,
+  }
+
+  localStorage.setItem("user", JSON.stringify(userData))
 
 
     setUserName(name)
