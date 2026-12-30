@@ -2,6 +2,7 @@ import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
 import { WeatherProvider } from './context/WeatherContext.jsx'
 import { SearchProvider } from './context/SearchContext.jsx'
+import "modern-normalize/modern-normalize.css";
 import './index.css'
 import App from './App.jsx'
 
