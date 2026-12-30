@@ -4,24 +4,27 @@ import { getWeather } from "../../api/weather";
 const WeatherContext = createContext(null);
 
 export function WeatherProvider({ children }) {
-  const [weather, setWeather] = useState(null);
+  const [weather, setWeather] = useState([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState(null);
-  const [query, setQuery] = useState("");
+  const [searchValue, setSearchValue] = useState("");
 
   const fetchWeather = async (city) => {
     const cleanCity = city.toLowerCase().trim();
     setLoading(true);
     setError(null);
-    setQuery(cleanCity)
+    setSearchValue(cleanCity)
 
-
-    setLoading(true);
-    setError(null);
 
     try {
       const data = await getWeather(cleanCity);
-      setWeather(data);
+      setWeather((prevWeather) => [
+        ...prevWeather,
+        {
+          id: Date.now(),
+          ...data
+        }
+      ]);
     } catch (err) {
       setError(err);
     } finally {
