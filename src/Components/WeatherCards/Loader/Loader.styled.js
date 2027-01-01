@@ -7,7 +7,9 @@ export const Wait = styled.div`
   border-top-color: black;
   border-radius: 50%;
   animation: spin 0.8s linear infinite;
-
+display: flex;
+justify-self: center;
+align-items: center;
 
 @keyframes spin {
   to {
