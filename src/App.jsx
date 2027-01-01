@@ -1,4 +1,5 @@
 import Hero from "./Components/Hero/Hero";
+import Graph from "./Components/Graph/Graph";
 import Modal from "./Components/Modal/Modal";
 import Header from './Components/Header/Header'
 import WeatherCards from "./Components/WeatherCards/WeatherCards";
@@ -19,6 +20,7 @@ function App() {
       {isModalOpen === true && <Modal onClose={setIsModalOpen} setUserName={setUserName}/>}
       <Hero />
       <WeatherCards/>
+      <Graph/>
     </WeatherProvider>
   );
 }
