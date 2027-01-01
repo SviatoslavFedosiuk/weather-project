@@ -4,6 +4,7 @@ import Header from './Components/Header/Header'
 import WeatherCards from "./Components/WeatherCards/WeatherCards";
 import GlobalStyle from "./GlobalStyles";
 import { WeatherProvider } from "./context/WeatherContext";
+import Footer from "./Components/Footer/Footer";
 import { useState } from "react";
 import "./App.css";
 
@@ -15,10 +16,13 @@ function App() {
   return (
     <WeatherProvider>
       <GlobalStyle />
-      <Header onOpen={setIsModalOpen}  userName={userName}/>
-      {isModalOpen === true && <Modal onClose={setIsModalOpen} setUserName={setUserName}/>}
+      <Footer />
+      <Header onOpen={setIsModalOpen} userName={userName} />
+      {isModalOpen === true && (
+        <Modal onClose={setIsModalOpen} setUserName={setUserName} />
+      )}
       <Hero />
-      <WeatherCards/>
+      <WeatherCards />
     </WeatherProvider>
   );
 }
