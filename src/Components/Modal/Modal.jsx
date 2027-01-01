@@ -44,7 +44,7 @@ function Modal({onClose, setUserName}) {
     }
 
     localStorage.setItem("user", JSON.stringify(userData))
-=======
+
 
 
     setUserName(name)
