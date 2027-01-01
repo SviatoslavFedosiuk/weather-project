@@ -31,11 +31,13 @@ function Modal({onClose, setUserName}) {
       return
     }
 
-    if (!email.endsWith("@gmail.com")) {
 
-      alert("Email must end with @gmail.com!")
-      return
-    }
+     if (!email.endsWith("@gmail.com")) {
+    alert("Email must end with @gmail.com!")
+    return
+  }
+// =======
+   
 
     const userData = {
       name: name,
@@ -46,6 +48,8 @@ function Modal({onClose, setUserName}) {
     localStorage.setItem("user", JSON.stringify(userData))
 
 
+
+=======
 
     setUserName(name)
     onClose()
