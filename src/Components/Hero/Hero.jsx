@@ -11,15 +11,23 @@ import {
 import { useWeather } from "../../context/WeatherContext";
 import { Container } from "../../Container.styled";
 import { HiMagnifyingGlass } from "react-icons/hi2";
-import { weatherDate } from "../../../api/weather";
 
 function Hero() {
   const { weather, loading, error, fetchWeather } = useWeather();
   const [inputValue, setInputValue] = useState("");
 
-  const dateInfo = weather[0]?.current
-    ? weatherDate(weather[0].current.dt, weather[0].current.timezone)
-    : null;
+  const today = new Date();
+
+const dateInfo = {
+  monthYear: today.toLocaleDateString("en-US", {
+    month: "long",
+    year: "numeric",
+  }),
+  weekday: today.toLocaleDateString("en-US", {
+    weekday: "long",
+  }),
+  day: today.getDate(),
+};
 
   const handleSubmit = (e) => {
     e.preventDefault();
