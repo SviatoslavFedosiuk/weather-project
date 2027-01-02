@@ -21,7 +21,6 @@ import {
 import { weatherDate } from "../../../../api/weather";
 import { IoIosRefresh } from "react-icons/io";
 import { TfiTrash } from "react-icons/tfi";
-import sun from "../../../images/svg/sun.svg";
 
 function WeatherItem({ weather, id }) {
   const [pulseKey, setPulseKey] = useState(0);
@@ -113,7 +112,10 @@ function WeatherItem({ weather, id }) {
         <p>{dateInfo?.weekday ?? ""}</p>
       </DateRow>
 
-      <WeatherIcon src={sun} alt="Sun" />
+      <WeatherIcon
+  src={`https://openweathermap.org/img/wn/${weather.current.weather[0].icon}@2x.png`}
+  alt={weather.current.weather[0].description}
+/>
 
       <TempTitle>
         {`${Math.round(weather?.current?.main?.temp)}°C`}
