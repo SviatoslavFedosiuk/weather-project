@@ -2,7 +2,7 @@ import { useWeather } from "../../context/WeatherContext";
 import { Container } from "../../Container.styled";
 import WeatherItem from "./WeatherItem/WeatherItem";
 import Loader from "./Loader/Loader";
-import { CardsList } from "./WeatherCards.styled";
+import { CardsList, WeatherCard } from "./WeatherCards.styled";
 function WeatherCards() {
   const { weather, loading, error } = useWeather();
 
@@ -12,7 +12,7 @@ function WeatherCards() {
 
   return (
     <>
-      <section>
+      <WeatherCard>
         <Container>
           {loading && <Loader />}
 
@@ -26,7 +26,7 @@ function WeatherCards() {
 ))}
           </CardsList>
         </Container>
-      </section>
+      </WeatherCard>
     </>
   );
 }
