@@ -623,7 +623,7 @@ Error generating stack: `+e.message+`
 `,y6=P(function(e){return fo({tag:`svg`,attr:{viewBox:`0 0 512 512`},child:[{tag:`path`,attr:{d:`M462.3 62.6C407.5 15.9 326 24.3 275.7 76.2L256 96.5l-19.7-20.3C186.1 24.3 104.5 15.9 49.7 62.6c-62.8 53.6-66.1 149.8-9.9 207.9l193.5 199.8c12.5 12.9 32.8 12.9 45.3 0l193.5-199.8c56.3-58.1 53-154.3-9.8-207.9z`},child:[]}]})(e)})`
   color: #ff4d4d;
   font-size: 22px;
-`;function b6(e){return fo({tag:`svg`,attr:{version:`1.1`,viewBox:`0 0 17 17`},child:[{tag:`g`,attr:{},child:[]},{tag:`path`,attr:{d:`M10.935 2.016c-0.218-0.869-0.999-1.516-1.935-1.516-0.932 0-1.71 0.643-1.931 1.516h-3.569v1h11v-1h-3.565zM9 1.5c0.382 0 0.705 0.221 0.875 0.516h-1.733c0.172-0.303 0.485-0.516 0.858-0.516zM13 4h1v10.516c0 0.827-0.673 1.5-1.5 1.5h-7c-0.827 0-1.5-0.673-1.5-1.5v-10.516h1v10.516c0 0.275 0.224 0.5 0.5 0.5h7c0.276 0 0.5-0.225 0.5-0.5v-10.516zM8 5v8h-1v-8h1zM11 5v8h-1v-8h1z`},child:[]}]})(e)}var x6=`/weather-project/assets/sun-DHINp4pI.svg`;function $({weather:e,id:t}){let[n,r]=_.useState(0),{fetchWeather:i,setWeather:a,favorites:o,setFavorites:s}=te(),c=o.some(e=>e.cityId===t),l=e=>e==null?``:new Date(Date.now()+e*1e3).toISOString().slice(11,16),u=e?.current?.dt==null?null:S(e.current.dt,e.current.timezone),d=e=>{if(!e)return``;let t=new Date(`${e.monthYear} 1`),n=String(t.getMonth()+1).padStart(2,`0`);return`${String(e.day).padStart(2,`0`)}.${n}.${t.getFullYear()}`},f=new Intl.DisplayNames([`en`],{type:`region`}),p=e=>!e||typeof e!=`string`?``:f.of(e.toUpperCase()),m=()=>{r(e=>e+1),s(n=>n.some(e=>e.cityId===t)?n.filter(e=>e.cityId!==t):[...n,{cityId:t,cityName:e.current.name}])},h=e=>{a(t=>t.filter(t=>t.id!==e))};return w.jsxs(c6,{children:[w.jsxs(Q,{children:[w.jsx(`p`,{children:e?.current?.name}),w.jsx(`p`,{children:p(e?.current?.sys?.country)})]}),w.jsx(l6,{children:l(e?.current?.timezone)}),w.jsxs(u6,{children:[w.jsx(d6,{type:`button`,children:`Hourly forecast`}),w.jsx(d6,{type:`button`,children:`Weekly forecast`})]}),w.jsxs(f6,{children:[w.jsx(`p`,{children:d(u)}),w.jsx(`p`,{children:u?.weekday??``})]}),w.jsx(p6,{src:x6,alt:`Sun`}),w.jsx(m6,{children:`${Math.round(e?.current?.main?.temp)}°C`}),w.jsxs(h6,{children:[w.jsx(g6,{type:`button`,onClick:()=>i(e.current.name),children:w.jsx(a6,{})}),w.jsx(g6,{type:`button`,onClick:m,"aria-label":`Toggle favorite`,children:c?w.jsx(y6,{$isFavorite:!0,$animate:!0},n):w.jsx(v6,{$animate:n>0},n)}),w.jsx(_6,{type:`button`,children:`See more`}),w.jsx(g6,{type:`button`,onClick:()=>h(t),children:w.jsx(b6,{})})]})]})}var S6=P.div`
+`;function b6(e){return fo({tag:`svg`,attr:{version:`1.1`,viewBox:`0 0 17 17`},child:[{tag:`g`,attr:{},child:[]},{tag:`path`,attr:{d:`M10.935 2.016c-0.218-0.869-0.999-1.516-1.935-1.516-0.932 0-1.71 0.643-1.931 1.516h-3.569v1h11v-1h-3.565zM9 1.5c0.382 0 0.705 0.221 0.875 0.516h-1.733c0.172-0.303 0.485-0.516 0.858-0.516zM13 4h1v10.516c0 0.827-0.673 1.5-1.5 1.5h-7c-0.827 0-1.5-0.673-1.5-1.5v-10.516h1v10.516c0 0.275 0.224 0.5 0.5 0.5h7c0.276 0 0.5-0.225 0.5-0.5v-10.516zM8 5v8h-1v-8h1zM11 5v8h-1v-8h1z`},child:[]}]})(e)}function x6({weather:e,id:t}){let[n,r]=_.useState(0),{fetchWeather:i,setWeather:a,favorites:o,setFavorites:s}=te(),c=o.some(e=>e.cityId===t),l=e=>e==null?``:new Date(Date.now()+e*1e3).toISOString().slice(11,16),u=e?.current?.dt==null?null:S(e.current.dt,e.current.timezone),d=e=>{if(!e)return``;let t=new Date(`${e.monthYear} 1`),n=String(t.getMonth()+1).padStart(2,`0`);return`${String(e.day).padStart(2,`0`)}.${n}.${t.getFullYear()}`},f=new Intl.DisplayNames([`en`],{type:`region`}),p=e=>!e||typeof e!=`string`?``:f.of(e.toUpperCase()),m=()=>{r(e=>e+1),s(n=>n.some(e=>e.cityId===t)?n.filter(e=>e.cityId!==t):[...n,{cityId:t,cityName:e.current.name}])},h=e=>{a(t=>t.filter(t=>t.id!==e))};return w.jsxs(c6,{children:[w.jsxs(Q,{children:[w.jsx(`p`,{children:e?.current?.name}),w.jsx(`p`,{children:p(e?.current?.sys?.country)})]}),w.jsx(l6,{children:l(e?.current?.timezone)}),w.jsxs(u6,{children:[w.jsx(d6,{type:`button`,children:`Hourly forecast`}),w.jsx(d6,{type:`button`,children:`Weekly forecast`})]}),w.jsxs(f6,{children:[w.jsx(`p`,{children:d(u)}),w.jsx(`p`,{children:u?.weekday??``})]}),w.jsx(p6,{src:`https://openweathermap.org/img/wn/${e.current.weather[0].icon}@2x.png`,alt:e.current.weather[0].description}),w.jsx(m6,{children:`${Math.round(e?.current?.main?.temp)}°C`}),w.jsxs(h6,{children:[w.jsx(g6,{type:`button`,onClick:()=>i(e.current.name),children:w.jsx(a6,{})}),w.jsx(g6,{type:`button`,onClick:m,"aria-label":`Toggle favorite`,children:c?w.jsx(y6,{$isFavorite:!0,$animate:!0},n):w.jsx(v6,{$animate:n>0},n)}),w.jsx(_6,{type:`button`,children:`See more`}),w.jsx(g6,{type:`button`,onClick:()=>h(t),children:w.jsx(b6,{})})]})]})}var $=P.div`
   width: 40px;
   height: 40px;
   border: 4px solid #ffb36c;
@@ -639,23 +639,38 @@ align-items: center;
     transform: rotate(360deg);
   }
 }
-`;function C6(){return w.jsx(S6,{className:`loader`})}var w6=P.ul`
+`;function S6(){return w.jsx($,{className:`loader`})}var C6=P.section`
+margin-top: 36px;
+margin-bottom: 31px;
+@media (min-width: 768px) {
+    margin-top: 54px;
+margin-bottom: 44px;
+  }
+
+  @media (min-width: 1200px) {
+    margin-top: 60px;
+margin-bottom: 80px;
+  }
+`,w6=P.ul`
   list-style: none;
   margin: 0;
   padding: 0;
   display: grid;
+  grid-template-columns: repeat(1, minmax(280px, 350px));
   justify-content: center;
   align-items: center;
-  flex-wrap: wrap;
   gap: 20px;
+
   @media (min-width: 768px) {
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(2, minmax(280px, 350px));
+    gap: 24px;
   }
 
   @media (min-width: 1200px) {
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(3, minmax(280px, 350px));
+    gap: 30px;
   }
-`;function T6(){let{weather:e,loading:t,error:n}=te();return n?w.jsx(`p`,{children:`Mistake`}):w.jsx(w.Fragment,{children:w.jsx(`section`,{children:w.jsxs(Ea,{children:[t&&w.jsx(C6,{}),w.jsx(w6,{children:e.map(e=>w.jsx($,{id:e.id,weather:e},e.id))})]})})})}var E6=function(e,...t){let n=ma(e,...t),r=`sc-global-${er(JSON.stringify(n))}`,i=new va(n,r),a=e=>{let t=oa(),n=v.useContext(sa),a;{let e=v.useRef(null);e.current!==null&&e.current.sheet===t.styleSheet||(e.current={instance:t.styleSheet.allocateGSInstance(r),sheet:t.styleSheet}),a=e.current.instance}return t.styleSheet.server&&o(a,e,t.styleSheet,n,t.stylis),v.useLayoutEffect(()=>{t.styleSheet.server||o(a,e,t.styleSheet,n,t.stylis)},i.isStatic?[a,t.styleSheet,i]:[a,e,t.styleSheet,n,t.stylis,i]),v.useLayoutEffect(()=>()=>{t.styleSheet.server||i.removeStyles(a,t.styleSheet)},[a,t.styleSheet,i]),null};function o(e,t,n,r,o){if(i.isStatic)i.renderStyles(e,cn,n,o);else{let s=Object.assign(Object.assign({},t),{theme:_n(t,r,a.defaultProps)});i.renderStyles(e,s,n,o)}}return v.memo(a)}`
+`;function T6(){let{weather:e,loading:t,error:n}=te();return n?w.jsx(`p`,{children:`Mistake`}):w.jsx(w.Fragment,{children:w.jsx(C6,{children:w.jsxs(Ea,{children:[t&&w.jsx(S6,{}),w.jsx(w6,{children:e.map(e=>w.jsx(x6,{id:e.id,weather:e},e.id))})]})})})}var E6=function(e,...t){let n=ma(e,...t),r=`sc-global-${er(JSON.stringify(n))}`,i=new va(n,r),a=e=>{let t=oa(),n=v.useContext(sa),a;{let e=v.useRef(null);e.current!==null&&e.current.sheet===t.styleSheet||(e.current={instance:t.styleSheet.allocateGSInstance(r),sheet:t.styleSheet}),a=e.current.instance}return t.styleSheet.server&&o(a,e,t.styleSheet,n,t.stylis),v.useLayoutEffect(()=>{t.styleSheet.server||o(a,e,t.styleSheet,n,t.stylis)},i.isStatic?[a,t.styleSheet,i]:[a,e,t.styleSheet,n,t.stylis,i]),v.useLayoutEffect(()=>()=>{t.styleSheet.server||i.removeStyles(a,t.styleSheet)},[a,t.styleSheet,i]),null};function o(e,t,n,r,o){if(i.isStatic)i.renderStyles(e,cn,n,o);else{let s=Object.assign(Object.assign({},t),{theme:_n(t,r,a.defaultProps)});i.renderStyles(e,s,n,o)}}return v.memo(a)}`
   *,
   *::before,
   *::after {
